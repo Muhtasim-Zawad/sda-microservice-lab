@@ -4,7 +4,6 @@ import com.example.customer_service.entity.Customer;
 import com.example.customer_service.service.CustomerService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
-@CrossOrigin(origins = "https://hoppscotch.io")
 @RestController
 @RequestMapping("/customers")
 public class CustomerController {

@@ -4,7 +4,6 @@ import com.example.employee_service.entity.Employee;
 import com.example.employee_service.service.EmployeeService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
-@CrossOrigin(origins = "https://hoppscotch.io")
 @RestController
 @RequestMapping("/employees")
 public class EmployeeController {
